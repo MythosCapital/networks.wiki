@@ -1,8 +1,8 @@
 # Mythos Cosmos Validator Proposal
 
-Vist: [mythos cosmos](http://www.mythos.services/cosmos)
+Vist: [www.mythos.services/cosmos](http://www.mythos.services/cosmos)
 
-Status: Gaia3 Testnet (not in production)
+Status: Live on Gaia3 Testnet (not in production)
 
 **About Mythos:**
 Mythos Services is a crypto utility service by [Mythos Capital](http://www.mythos.capital) that validates and operates crypto networks. Our mission is to increase the value of the network for all.
