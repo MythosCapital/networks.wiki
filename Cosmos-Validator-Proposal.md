@@ -1,6 +1,7 @@
 # Mythos Cosmos Validator Proposal
 
 Vist: [mythos cosmos](http://www.mythos.services/cosmos)
+
 Status: Gaia3 Testnet (not in production)
 
 **About Mythos:**
