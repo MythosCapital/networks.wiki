@@ -1,5 +1,6 @@
 # Mythos Cosmos Validator Proposal
 
+* Version: 0.5
 
 ## At a Glance
 
