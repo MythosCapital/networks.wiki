@@ -17,7 +17,7 @@ While all Atom holders must delegate in order to receive block rewards, the Myth
 ## Features
 Our more secure and professionally managed validator will protect your assets from slashing and optimize your returns. The Mythos validator includes the following:
 
-* 99.99% uptime commitment
+* 99.982% uptime (Tier 3)
 * Hardware key management via hardware security module 
 * Sentry-node configuration for DDoS Prevention
 * Tier 1 certified physical datacenter
