@@ -12,7 +12,7 @@
 ## Description
 Mythos operates a validator on the [Cosmos Network](www.cosmos.network) called Mythos-Cosmos1. Individuals and groups can delegate Atoms to Mythos and receive a block reward proportional to the number of Atoms delegated. Reward amounts are set by the Cosmos protocol and will likely range +/- 8% annual returns per year at launch. Currently, the protocol allows a maximum of 100 validators. 
 
-While all Atom holders must delegate in order to receive block rewards, the Mythos validator is a premium tier validator optimized for large holders. Our validator provides large holders with the additional security, insight, and support levels required to protect the value of their assets. We define large holders as an individual or group with more than 100,000 Atoms.   
+While all Atom holders must delegate in order to receive block rewards, the Mythos validator is a premium tier validator optimized for large holders. Our validator provides large holders with the additional security, insight, and support levels required to protect the value of their assets. (We define large holders as an individual or group with more than 100,000 Atoms.)   
 
 ## Features
 Our more secure and professionally managed validator will protect your assets from slashing and optimize your returns. The Mythos validator includes the following:
@@ -36,15 +36,15 @@ Our validator is in the process of undergoing a third-party security audit to th
 
 ### Big Fish 24/7 Support
 
-Mythos support agents are available 24/7 to assist with support issues, answer questions, and to help you delegate to the Mythos validator. Contact support [here](www.mythos.services/contact).
+Mythos support agents are always available to assist with support issues, answer questions, and to help delegate to the Mythos validator. Contact support on a 24/7 basis [here](www.mythos.services/contact).
 
 ### Stakers Bulletins
 
-Stakers Bulletins keep you informed by publishing timely insights on the issues that affect the value of your Atoms including governance items, protocol changes, and the wider Cosmos ecosystem. Our private newsletter is exclusively available to Mythos stakers. If you plan to stake with Mythos, you can [sign up]((www.mythos.services)) for eligibility. 
+Stakers Bulletins keep our delegates informed by publishing timely insights on the issues that affect the value of their Atoms including governance items, protocol changes, and the wider Cosmos ecosystem. Our private newsletter is exclusively available to Mythos stakers. If you plan to stake with Mythos, you can [sign up]((www.mythos.services)) for eligibility. 
 
 ### Hodler Alignment
 
-We’re Cosmos investors like you and we delegate our Atoms alongside yours to ensure maximum alignment. Atoms are held and retained by our [Mythos Capital](www.mythos.capital) fund. 
+We’re Cosmos holders like you and we delegate our Atoms alongside yours to ensure we stay aligned with our delegates to optimize rewards and minimize slashing. Atoms are held and retained by our [Mythos Capital](www.mythos.capital) fund. 
 
 ## Governance
 
