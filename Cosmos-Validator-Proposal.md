@@ -12,7 +12,7 @@
 ## Description
 Mythos operates a validator on the [Cosmos Network](www.cosmos.network) called Mythos-Cosmos1. Individuals and groups can delegate Atoms to Mythos and receive a block reward proportional to the number of Atoms delegated. Reward amounts are set by the Cosmos protocol and will likely range +/- 8% annual returns per year at launch. Currently, the protocol allows a maximum of 100 validators. 
 
-While all Atom holders must delegate in order to receive block rewards, the Mythos validator is a premium tier validator optimized for large holders. We provide large holders with the additional security, insight, and guaranteed service levels to protect the value of their assets. We define large holders as an individual or group with more than 100,000 Atoms.   
+While all Atom holders must delegate in order to receive block rewards, the Mythos validator is a premium tier validator optimized for large holders. Our validator provides large holders with the additional security, insight, and support levels required to protect the value of their assets. We define large holders as an individual or group with more than 100,000 Atoms.   
 
 ## Features
 Our more secure and professionally managed validator will protect your assets from slashing and optimize your returns. The Mythos validator includes the following:
