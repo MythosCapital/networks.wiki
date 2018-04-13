@@ -44,17 +44,19 @@ Stakers Bulletins keep our delegates informed by publishing timely insights on t
 
 ### Hodler Alignment
 
-We’re Cosmos holders like you and we delegate our Atoms alongside yours to ensure we stay aligned with our delegates to optimize rewards and minimize slashing. Atoms are held and retained by our [Mythos Capital](http://www.mythos.capital) fund. 
+We’re Cosmos holders like you and we delegate our Atoms alongside our delegates to ensure we stay financially aligned in our goal of optimizing rewards and minimizing slashing. Atoms are held and retained by our [Mythos Capital](http://www.mythos.capital) fund. 
 
 ## Governance
 
-Informed participation in Cosmos governance is an important part of the process for both delegates and validators as it is required by the protocol and integral for the health of the community. Many aspects of the governance process are in the design phase and we are closely monitoring development.  
+Informed participation in Cosmos governance is an important part of the process for delegates and validators as is  both required by the protocol and integral for the health of the community. 
 
 We our role in governance will be based on three principles:
 
 1) Optimize for the long-term value of the network
 2) Keep our delegates maximally informed
 3) Participate in governance with transparency and integrity
+
+Many aspects of the Cosmos governance process are in the design phase and we are closely monitoring development as it evolves.  
 
 ## Rewards
 
