@@ -32,7 +32,7 @@ Mythos uses Equinix Washington DC based data centers. [Equinix](https://www.equi
 
 ### Third-party Audited Security
 
-Our validator is in the process of undergoing a third-party security audit to the [CryptoCurrency Security Standard](https://cryptoconsortium.org/standards/CCSS) and we expect to achieve full compliance as a  [Level 1](https://cryptoconsortium.github.io/CCSS/Matrix/) system. Additionally, our physical location is SSAE16 SOC-1 Type II, SOC-2 Type II, PCI-DSS and ISO 27001 certified with details available upon request. 
+Our validator is in the process of undergoing a third-party security audit to the [CryptoCurrency Security Standard](https://cryptoconsortium.org/standards/CCSS) and we expect to achieve full compliance as a  [Level 1](https://cryptoconsortium.github.io/CCSS/Matrix/) system. Additionally, our physical location is SSAE16 SOC-1 Type II, SOC-2 Type II, PCI-DSS and ISO 27001. 
 
 ### Big Fish 24/7 Support
 
