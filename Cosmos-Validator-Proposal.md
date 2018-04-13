@@ -5,28 +5,62 @@
 
 * Validator: Mythos Capital, LLC.
 * Website: [www.mythos.services/cosmos](http://www.mythos.services/cosmos)
-* Network: Cosmos
+* Network: [Cosmos](www.cosmos.network)
 * Staking Asset: Atoms
 * Status: Deployed on Gaia3 Testnet
 
 ## Description
-Mythos operates a validator on the Cosmos Network called Mythos-Cosmos1. Individuals and groups can delegate Atoms to Mythos and receive a block reward proportional to the number of Atoms delegated. Reward amounts are set by the Cosmos protocol and will likely in the 8% per year range at launch. Currently, the protocol allows a maximum of 100 validators to validate. 
+Mythos operates a validator on the [Cosmos Network](www.cosmos.network) called Mythos-Cosmos1. Individuals and groups can delegate Atoms to Mythos and receive a block reward proportional to the number of Atoms delegated. Reward amounts are set by the Cosmos protocol and will likely range +/- 8% per year at launch. Currently, the protocol allows a maximum of 100 validators. 
 
-While all Atom holders must delegate in order to receive a block reward, the Mythos validator is a higher tier validator optimized for larger holders of Atoms. Large holders require additional security, insight, and guaranteed service levels. We define large holders as any individual or group with more than 100,000 Atoms.   
+While all Atom holders must delegate in order to receive block rewards, the Mythos validator is a premium tier validator optimized for large holders. We provide large holders with the additional security, insight, and guaranteed service levels to protect the value of their assets. We define large holders as an individual or group with more than 100,000 Atoms.   
 
 ## Features
-The Mythos validator includes the following:
+Our more secure and professionally managed validator will protect your assets from slashing and optimize your returns. The Mythos validator includes the following:
 
 * 99.99% uptime commitment
-* Hardware key management via HSM
-* Sentry-node DDoS Prevention
-* Tier 1 Physical datacenter
+* Hardware key management via hardware security module 
+* Sentry-node configuration for DDoS Prevention
+* Tier 1 certified physical datacenter
 * Cloud-based monitoring
-* 
+* Big Fish 24/7 Support
+* Stakers Bulletins
+* Third-party Audited Security
+
+### Data center
+
+Mythos uses Equinix Washington DC based data centers. [https://www.equinix.com/](Equinix) provides us the highest levels of physical security and reliability and is trusted by the world's most secure government agencies and fintech companies. 
+
+### Third-party Audited Security
+
+Our validator is in the process of undergoing a third-party security audit to the [CryptoCurrency Security Standard](https://cryptoconsortium.org/standards/CCSS) and we expect to achieve full compliance as a  [https://cryptoconsortium.github.io/CCSS/Matrix/](Level 1) system. Additionally, our physical location is SSAE16 SOC-1 Type II, SOC-2 Type II, PCI-DSS and ISO 27001 certified with details available upon request. 
+
+### Big Fish 24/7 Support
+
+Mythos support agents are available 24/7 to assist with support issues, answer questions, and to help you delegate to the Mythos validator. Contact support [here](www.mythos.services/contact).
+
+### Stakers Bulletins
+
+Stakers Bulletins keep you informed by publishing timely insights on the issues that affect the value of your Atoms including governance items, protocol changes, and the wider Cosmos ecosystem. Our private newsletter is exclusively available to Mythos stakers. If you plan to stake with Mythos, you can [sign up]((www.mythos.services)) for eligibility. 
+
+### Hodler Alignment
+
+We’re Cosmos investors like you and we delegate our Atoms alongside yours to ensure maximum alignment. Atoms are held and retained by our [Mythos Capital](www.mythos.capital) fund. 
 
 ## Governance
 
+Informed participation in Cosmos governance is an important part of the process for both delegates and validators as it is required by the protocol and integral for the health of the community. Many aspects of the governance process are in the design phase and we are closely monitoring development.  
+
+We our role in governance will be based on three principles:
+
+1) Optimize for the long-term value of the network
+2) Keep our delegates maximally informed
+3) Participate in governance with transparency and integrity
+
 ## Rewards
 
+This section will be updated at launch. 
+
 ## Getting Started
+
+We're currently testing our validator on the Cosmos test network, but sign up to get early access to launch information. Once launched, delegation to the Mythos validator can be conducted using the [Cosmos Voyager Wallet](https://cosmos.network/voyager). 
 
