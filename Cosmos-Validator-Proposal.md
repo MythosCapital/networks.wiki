@@ -28,7 +28,7 @@ Our more secure and professionally managed validator will protect your assets fr
 
 ### Data center
 
-Mythos uses Equinix Washington DC based data centers. [Equinix](https://www.equinix.com/) provides us the highest levels of physical security and reliability and is trusted by the world's most secure government agencies and fintech companies. 
+Mythos uses Equinix data centers with locations in Washington DC. [Equinix](https://www.equinix.com/) provides us the highest levels of physical security and reliability and is trusted by the world's most secure government agencies and fintech companies. 
 
 ### Third-party Audited Security
 
