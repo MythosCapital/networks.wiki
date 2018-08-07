@@ -8,7 +8,7 @@ Version: 0.5
 * Website: [www.mythos.services/cosmos](http://www.mythos.services/cosmos)
 * Network: [Cosmos](www.cosmos.network)
 * Staking Asset: Atoms
-* Status: Deployed on Gaia 5000 Testnet
+* Status: Deployed on Gaia 7000 series Testnet(s)
 
 ## Description
 Mythos operates a validator on the [Cosmos Network](http://www.cosmos.network) called Mythos-Cosmos1. Individuals and groups can delegate Atoms to Mythos and receive a block reward proportional to the number of Atoms delegated. Reward amounts are set by the Cosmos protocol and will likely range +/- 8% annual returns per year at launch. Currently, the protocol allows a maximum of 100 validators. 
