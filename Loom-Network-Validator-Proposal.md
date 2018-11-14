@@ -1,6 +1,6 @@
-# Mythos Cosmos Validator Proposal
+# Mythos Loom Network Validator Proposal
 
-Version: 0.5
+Version: 0.1
 
 ## At a Glance
 
