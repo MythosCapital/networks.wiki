@@ -62,7 +62,7 @@ Reward details will be provided closer to launch.
 
 ## Getting Started
 
-While detailsare still being defined, we expect a simple delegation process like the following:
+While details are still being defined, we expect a simple delegation process like the following:
 
 * Create an account on the PlasmaChain Delegators site (launching soon)
 * Deposit your LOOM tokens onto the PlasmaChain
