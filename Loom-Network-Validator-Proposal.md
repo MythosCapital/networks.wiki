@@ -7,7 +7,7 @@ Version: 0.1
 * Validator: Mythos Capital, LLC.
 * Website: [www.mythos.services/loom](http://www.mythos.services/loom)
 * Network: [Loom Network](https://loomx.io/)
-* Staking Asset: LOOM
+* Staking Asset: [LOOM](https://coinmarketcap.com/currencies/loom-network/)
 * Status: Deployed on PlasmaChain Testnet
 
 ## Description
