@@ -62,4 +62,10 @@ Reward details will be provided closer to launch.
 
 ## Getting Started
 
-This section will be updated at launch. 
+While detailsare still being defined, we expect a simple delegation process like the following:
+
+* Create an account on the PlasmaChain Delegators site (launching soon)
+* Deposit your LOOM tokens onto the PlasmaChain
+* Search the list of validator candidates and select "Mythos" 
+* Enter the amount you’d like to delegate
+* Click the Delegate button
