@@ -1,5 +1,6 @@
 Mythos provides staking and validator services for the following networks:
 
-* Cosmos Network [(see proposal)](https://github.com/MythosCapital/networks/wiki/Cosmos-Validator-Proposal)
+* [Cosmos Network Proposal](https://github.com/MythosCapital/networks/wiki/Cosmos-Validator-Proposal)
+* [Cosmos Network Proposal](https://github.com/MythosCapital/networks/wiki/Loom-Network-Validator-Proposal)
 
-Additional networks will be added soon.
+Watch for additional networks to be added.
