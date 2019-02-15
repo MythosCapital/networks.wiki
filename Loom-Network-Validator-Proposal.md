@@ -1,7 +1,6 @@
 # Mythos Loom Network Validator Proposal
 
-Version: 0.1
-
+Version: 1.0
 ## At a Glance
 
 * Validator: Mythos Capital, LLC.
