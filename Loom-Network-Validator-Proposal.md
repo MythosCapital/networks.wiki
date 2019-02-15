@@ -7,11 +7,11 @@ Version: 1.0
 * Website: [www.mythos.services/loom](http://www.mythos.services/loom)
 * Network: [Loom Network](https://loomx.io/)
 * Staking Asset: [LOOM](https://coinmarketcap.com/currencies/loom-network/)
-* Status: Deployed on PlasmaChain Testnet
+* Status: Deployed in Production!
 
 ## Description
 
-Mythos operates a validator on the [Loom Network](https://loomx.io/) [PlasmaChain](https://loomx.io/developers/docs/en/intro-loom-sdk.html#plasmachain-a-plasma-cash-backed-hub-for-transacting-between-sidechains-and-ethereum-mainnet) under the name Mythos. Once the production mainnet launches, Individuals and groups will be able to delegate LOOM Tokens to Mythos and receive a block reward proportional to the number of LOOM delegated. Reward amounts will be set by the LOOM protocol. 
+Mythos operates a validator on the [Loom Network](https://loomx.io/) [PlasmaChain](https://loomx.io/developers/docs/en/intro-loom-sdk.html#plasmachain-a-plasma-cash-backed-hub-for-transacting-between-sidechains-and-ethereum-mainnet) under the name Mythos. LOOM's production mainnet has launched and we're actively accepting stakers. You can delegate LOOM Tokens to Mythos and receive a block reward proportional to the number of LOOM delegated. Reward amounts will be set by the LOOM protocol. 
 
 By delegating LOOM Tokens to Mythos, delegates will providing economic security to the LOOM PlasmaChain as the Mythos validator creates produces new blocks with Loom transactions. The PlasmaChain is the component of the Loom Network that will serve as a bridge between Loom sidechains and the Ethereum mainnet. It includes a marketplace to enable off-chain digital tokens and collectibles exchange all secured by the Ethereum mainchain.
 
